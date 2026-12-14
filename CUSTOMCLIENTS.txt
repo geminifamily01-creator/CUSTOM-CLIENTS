@@ -1,5 +1,2 @@
 NOTICE
 
-UID BYPASS
-
-
